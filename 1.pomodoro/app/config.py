@@ -1,0 +1,4 @@
+class Config:
+    WORK_SECONDS = 25 * 60
+    SHORT_BREAK_SECONDS = 5 * 60
+    LONG_BREAK_SECONDS = 15 * 60
