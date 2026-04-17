@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>ポモドーロタイマー</h1>
+      <p>ステップ1: Flask土台構築が完了しました。</p>
+      <section>
+        <h2>初期設定</h2>
+        <ul>
+          <li>作業: {{ timer_settings.work_seconds }}秒</li>
+          <li>短休憩: {{ timer_settings.short_break_seconds }}秒</li>
+          <li>長休憩: {{ timer_settings.long_break_seconds }}秒</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
